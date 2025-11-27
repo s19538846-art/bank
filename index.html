@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="stylesheet" href="./style.css">
+      <title>Document</title>
+  </head>
+  <body>
+
+  <main class="container">
+      <h1>Мини-банк (демо)</h1>
+
+
+      <section class="panel">
+          <h2>Клиенты</h2>
+
+
+          <form id="createClientForm" class="form-inline">
+              <input id="newName" placeholder="Имя клиента" required />
+              <input id="newBalance" type="number" placeholder="Начальный баланс" value="0" />
+              <button id="createClientBtn" type="submit">Создать клиента</button>
+          </form>
+      </section>
+
+
+      <section class="panel">
+          <h2>Операции</h2>
+
+          <div class="operations">
+              <div class="op">
+                  <h3>Пополнение / Снятие</h3>
+                  <select id="opClientSelect"></select>
+                  <input id="opAmount" type="number" placeholder="Сумма" />
+                  <div class="op-buttons">
+                      <button id="btnDeposit">Пополнить</button>
+                      <button id="btnWithdraw">Снять</button>
+                  </div>
+              </div>
+
+
+              <div class="op">
+                  <h3>Удалить клиента</h3>
+                  <select id="deleteSelect"></select>
+                  <button id="btnDelete">Удалить</button>
+              </div>
+          </div>
+      </section>
+  </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
